@@ -1,0 +1,4 @@
+body { background: #f0f2f5; }
+.navbar { background: #ff0000; }
+.video-card:hover { transform: scale(1.02); transition: 0.3s; }
+#progress-wrapper { display: none; }
